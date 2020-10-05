@@ -1,3 +1,3 @@
-Welcome to the loctio wiki!
+Welcome to the Loctio wiki!
 
 [[Ubuntu - start on login]]
