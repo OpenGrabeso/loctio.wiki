@@ -2,5 +2,5 @@
 - create `.gnomerc` in your home`
 
 ```
-&/usr/bin/java -jar ~/local/bin/loctio-tray.jar
+/usr/bin/java -jar ~/local/bin/loctio-tray.jar &
 ```
